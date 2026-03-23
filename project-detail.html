@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目详情 - 个人网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">我的个人网站</a>
+            <div class="menu">
+                <a href="index.html">首页</a>
+                <a href="about.html">关于我</a>
+                <a href="projects.html">项目</a>
+                <a href="contact.html">联系我</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 项目详情区域 -->
+    <section class="project-detail-section">
+        <div class="container">
+            <a href="projects.html" class="back-link"><i class="fas fa-arrow-left"></i> 返回项目列表</a>
+
+            <h2 class="project-detail-title">响应式电商网站</h2>
+            <div class="project-meta">
+                <span class="meta-item"><i class="fas fa-calendar-alt"></i> 2023年6月</span>
+                <span class="meta-item"><i class="fas fa-tags"></i> Web开发, React, Node.js</span>
+                <span class="meta-item"><i class="fas fa-link"></i> <a href="#" target="_blank">查看在线演示</a></span>
+            </div>
+
+            <div class="project-gallery">
+                <!-- 项目主图占位符 -->
+                <div class="main-project-image">
+                    <div class="placeholder-image" style="background-color: #1E1E1E; width: 100%; height: 450px; border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-laptop-code" style="font-size: 5rem; color: var(--text-muted);"></i>
+                    </div>
+                </div>
+
+                <!-- 项目缩略图占位符 -->
+                <div class="project-thumbnails">
+                    <div class="placeholder-image" style="background-color: #1E1E1E; width: 100%; height: 100px; border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-image" style="font-size: 1.5rem; color: var(--text-muted);"></i>
+                    </div>
+                    <div class="placeholder-image" style="background-color: #1E1E1E; width: 100%; height: 100px; border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-image" style="font-size: 1.5rem; color: var(--text-muted);"></i>
+                    </div>
+                    <div class="placeholder-image" style="background-color: #1E1E1E; width: 100%; height: 100px; border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-image" style="font-size: 1.5rem; color: var(--text-muted);"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-detail-content">
+                <div class="project-description">
+                    <h3>项目描述</h3>
+                    <p>
+                        这是一个全功能的响应式电商平台，专为小型企业设计。该网站提供完整的购物体验，包括产品浏览、分类筛选、购物车管理、用户账户和安全支付集成。
+                    </p>
+                    <p>
+                        网站采用React构建前端界面，Node.js和Express提供后端支持，MongoDB作为数据库存储产品和用户信息。整个系统设计注重性能优化和用户体验，确保在各种设备上都能提供一致且流畅的购物体验。
+                    </p>
+                </div>
+
+                <div class="project-features">
+                    <h3>主要功能</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 响应式设计，适配移动端、平板和桌面设备</li>
+                        <li><i class="fas fa-check"></i> 高级产品搜索和筛选系统</li>
+                        <li><i class="fas fa-check"></i> 用户注册/登录和个性化账户管理</li>
+                        <li><i class="fas fa-check"></i> 购物车和愿望清单功能</li>
+                        <li><i class="fas fa-check"></i> 多种支付方式集成</li>
+                        <li><i class="fas fa-check"></i> 产品评价和评分系统</li>
+                    </ul>
+                </div>
+
+                <div class="project-technologies">
+                    <h3>技术栈</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Redux</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">JWT</span>
+                        <span class="tech-tag">REST API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2023 我的个人网站. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

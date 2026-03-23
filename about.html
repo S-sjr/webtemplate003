@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 个人网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">我的个人网站</a>
+            <div class="menu">
+                <a href="index.html">首页</a>
+                <a href="about.html">关于我</a>
+                <a href="projects.html">项目</a>
+                <a href="contact.html">联系我</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 关于我区域 -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="profile-image">
+                    <!-- 这里将放置个人照片，用户可后续添加到assets文件夹 -->
+                    <div class="placeholder-image" style="background-color: #1E1E1E; width: 250px; height: 250px; border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-user" style="font-size: 5rem; color: var(--text-muted);"></i>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h3>你好，我是<span class="highlight">开发者</span></h3>
+                    <p class="profile-description">
+                        我是一名充满热情的开发者，专注于创建优雅且实用的数字体验。拥有5年的Web开发经验，擅长前端设计与后端开发的结合。
+                        我热衷于学习新技术，并将其应用到实际项目中，创造既美观又功能强大的解决方案。
+                    </p>
+                    <div class="personal-details">
+                        <div class="detail-item"><i class="fas fa-envelope"></i> <span>contact@example.com</span></div>
+                        <div class="detail-item"><i class="fas fa-phone"></i> <span>+86 123 4567 8910</span></div>
+                        <div class="detail-item"><i class="fas fa-map-marker-alt"></i> <span>中国，北京</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 技能部分 -->
+            <div class="skills-section">
+                <h3 class="section-subtitle">我的技能</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                        <h4>HTML5</h4>
+                        <div class="skill-progress"><div class="progress-bar" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                        <h4>CSS3</h4>
+                        <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-js"></i></div>
+                        <h4>JavaScript</h4>
+                        <div class="skill-progress"><div class="progress-bar" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-react"></i></div>
+                        <h4>React</h4>
+                        <div class="skill-progress"><div class="progress-bar" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                        <h4>Node.js</h4>
+                        <div class="skill-progress"><div class="progress-bar" style="width: 70%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-git"></i></div>
+                        <h4>Git</h4>
+                        <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2023 我的个人网站. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
